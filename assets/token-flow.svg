@@ -1,0 +1,69 @@
+<svg width="1400" height="700" viewBox="0 0 1400 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1400" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0E10"/>
+      <stop offset="0.65" stop-color="#090B0D"/>
+      <stop offset="1" stop-color="#171109"/>
+    </linearGradient>
+    <linearGradient id="line2" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00D4AA"/>
+      <stop offset="0.5" stop-color="#FFD67A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#14231F"/>
+      <stop offset="1" stop-color="#121418"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="700" rx="32" fill="url(#bg2)"/>
+  <text x="72" y="86" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="42" font-weight="700">Economy Flow</text>
+  <text x="72" y="116" fill="#8EA09A" font-family="Arial, sans-serif" font-size="18">How value moves through the oil empire</text>
+
+  <g transform="translate(80 178)">
+    <g>
+      <rect width="250" height="158" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
+      <text x="28" y="48" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">ENTRY</text>
+      <text x="28" y="88" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="700">OILX</text>
+      <text x="28" y="120" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="16">The operating currency used to enter and expand the empire.</text>
+    </g>
+    <g transform="translate(336 0)">
+      <rect width="250" height="158" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
+      <text x="28" y="48" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">OWNERSHIP</text>
+      <text x="28" y="88" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="700">LEASES + RIGS</text>
+      <text x="28" y="120" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="16">Capital turns into land control and machine power.</text>
+    </g>
+    <g transform="translate(672 0)">
+      <rect width="250" height="158" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
+      <text x="28" y="48" fill="#F5B945" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">PRODUCTION</text>
+      <text x="28" y="88" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="700">CRUDE</text>
+      <text x="28" y="120" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="16">Extraction output created by assigned rigs on live leases.</text>
+    </g>
+    <g transform="translate(1008 0)">
+      <rect width="250" height="158" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
+      <text x="28" y="48" fill="#FFB14F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">INDUSTRY</text>
+      <text x="28" y="88" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="700">REF</text>
+      <text x="28" y="120" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="16">Refined output that pushes the loop deeper than raw extraction.</text>
+    </g>
+  </g>
+
+  <g transform="translate(188 394)">
+    <rect width="1024" height="188" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="38" y="56" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="28" font-weight="700">Why the loop matters</text>
+    <text x="38" y="98" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="19">The economy is meant to reward empire building, not random clicking.</text>
+    <text x="38" y="138" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="18" font-weight="700">Spend -> Own -> Produce -> Refine -> Reinvest</text>
+    <text x="38" y="170" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Good strategy is about timing, positioning, maintenance, and smart expansion under pressure.</text>
+  </g>
+
+  <g stroke="url(#line2)" stroke-width="5" stroke-linecap="round">
+    <path d="M330 257H404">
+      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M666 257H740">
+      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" begin="0.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1002 257H1076">
+      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
