@@ -24,6 +24,22 @@ Players own the key game assets used in the empire loop, including lease and rig
 
 `REF` is the refined resource created by processing `CRUDE`.
 
+## What is BARRELCREDIT?
+
+`BARRELCREDIT` is export settlement credit. Players earn it by shipping `REF` through timed logistics routes and claiming the shipment after it matures.
+
+## What is logistics?
+
+Logistics is the export layer after refining. A player ships `REF`, waits for the route timer, then claims `BARRELCREDIT`. Different routes can have different speed, cost, and output tradeoffs.
+
+## Why would I use ETCPOWv2 in the game?
+
+`ETCPOWv2` is the wider ecosystem token. In player-facing gameplay it can receive preferred utility paths, such as better shipping fee options where supported.
+
+## What can BARRELCREDIT be used for?
+
+It can be redeemed for configured offers such as route vouchers, identity/cosmetic items, event entries, or other receipt-backed utility as the game expands.
+
 ## Do I need both a lease and a rig?
 
 Yes, the core loop is built around land plus machinery. A rig needs a place to operate.

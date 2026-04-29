@@ -2,7 +2,7 @@
 
 Public-facing documentation for the ETC Classic oil empire game.
 
-ETCMCV2 Oil Empire is a blockchain-native strategy game built around land control, rig management, industrial production, and player-owned assets. Players acquire leases, deploy rigs, produce `CRUDE`, refine it into `REF`, and operate inside a live player economy powered by `OILX`.
+ETCMCV2 Oil Empire is a blockchain-native strategy game built around land control, rig management, industrial production, export logistics, and player-owned assets. Players acquire leases, deploy rigs, produce `CRUDE`, refine it into `REF`, ship refined output through timed routes, earn `BARRELCREDIT`, and operate inside a live player economy powered by `OILX`.
 
 This repository is the public docs surface. It is intended for players, partners, creators, and community members.
 
@@ -17,6 +17,7 @@ This repository is the public docs surface. It is intended for players, partners
 ## At A Glance
 
 - Built around land, rigs, production, refining, and trading
+- Adds REF export logistics, timed shipments, and BARRELCREDIT settlement
 - Designed as a real game loop, not just a token screen
 - Dark industrial oilfield fantasy with blockchain-native ownership
 - Focused on progression, empire growth, and player-driven economic pressure
@@ -26,6 +27,7 @@ This repository is the public docs surface. It is intended for players, partners
 - [Getting Started](docs/getting-started.md)
 - [Game Loop](docs/game-loop.md)
 - [Tokens](docs/tokens.md)
+- [Logistics and BARRELCREDIT](docs/logistics-and-barrelcredit.md)
 - [Leases and Rigs](docs/leases-and-rigs.md)
 - [Marketplace](docs/marketplace.md)
 - [FAQ](docs/faq.md)
@@ -37,6 +39,7 @@ This repository is the public docs surface. It is intended for players, partners
 - An oilfield empire game on Ethereum Classic
 - A player-owned economy with NFTs and game tokens
 - A strategy game focused on land, machinery, output, timing, and market decisions
+- A production chain where raw output can move from `CRUDE` to `REF` to export settlement credit
 - A long-term progression game, not a one-click idle screen
 
 ## Economy Snapshot
@@ -60,8 +63,9 @@ This repository is the public docs surface. It is intended for players, partners
 5. Let production build
 6. Claim `CRUDE`
 7. Refine into `REF`
-8. Maintain and improve your operation
-9. Trade or expand
+8. Ship `REF` through timed logistics routes
+9. Claim `BARRELCREDIT`
+10. Redeem, trade, reinvest, or expand
 
 ## Documentation Index
 
@@ -69,7 +73,8 @@ This repository is the public docs surface. It is intended for players, partners
 |---|---|
 | [Getting Started](docs/getting-started.md) | First-time player overview |
 | [Game Loop](docs/game-loop.md) | The full empire progression loop |
-| [Tokens](docs/tokens.md) | What `OILX`, `CRUDE`, and `REF` do |
+| [Tokens](docs/tokens.md) | What `OILX`, `CRUDE`, `REF`, `BARRELCREDIT`, and `ETCPOWv2` do |
+| [Logistics and BARRELCREDIT](docs/logistics-and-barrelcredit.md) | REF shipping, route timing, BARRELCREDIT claims, and redemption |
 | [Leases and Rigs](docs/leases-and-rigs.md) | The two core empire assets |
 | [Marketplace](docs/marketplace.md) | Trading and price discovery |
 | [FAQ](docs/faq.md) | Short answers for common questions |
@@ -78,6 +83,6 @@ This repository is the public docs surface. It is intended for players, partners
 
 ## Public Notes
 
-- This repo avoids private deployment details, sensitive operator information, and internal infrastructure notes.
+- This repo avoids behind-the-scenes project details and focuses on what players need to understand.
 - Nothing here should be treated as financial advice.
-- Final public contract addresses, marketplace links, and launch announcements will be added once they are ready to publish.
+- Final public app links, player contract addresses, marketplace links, and launch announcements will be added once they are ready to publish.

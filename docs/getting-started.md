@@ -13,7 +13,9 @@ The basic flow is simple:
 5. Let production accumulate.
 6. Claim `CRUDE`.
 7. Refine `CRUDE` into `REF`.
-8. Reinvest, maintain, trade, and expand.
+8. Ship `REF` through a logistics route when you want export settlement.
+9. Claim `BARRELCREDIT` after the route unlocks.
+10. Redeem, reinvest, maintain, trade, and expand.
 
 ## Your First Goals
 
@@ -22,6 +24,8 @@ The basic flow is simple:
 - Assign the rig and start production
 - Claim your first `CRUDE`
 - Use the refinery to produce your first `REF`
+- Try your first REF shipment once logistics are live for your wallet
+- Claim or redeem your first `BARRELCREDIT`
 
 ## Core Assets
 
@@ -30,6 +34,8 @@ The basic flow is simple:
 - `OILX`: the main operating currency
 - `CRUDE`: raw production output
 - `REF`: refined resource created from `CRUDE`
+- `BARRELCREDIT`: export settlement credit from completed REF shipments
+- `ETCPOWv2`: the wider ecosystem token that can have preferred utility in some game routes
 
 ## What Makes Progress
 
@@ -38,6 +44,7 @@ Progress comes from decisions, not just clicks.
 - Better lease locations improve your growth potential
 - Better rigs improve your fleet
 - Timing claims and refining matters
+- Route speed and shipping cost matter
 - Maintenance matters
 - Marketplace timing matters
 - Expansion and reinvestment matter
@@ -46,6 +53,7 @@ Progress comes from decisions, not just clicks.
 
 - [Game Loop](game-loop.md)
 - [Tokens](tokens.md)
+- [Logistics and BARRELCREDIT](logistics-and-barrelcredit.md)
 - [Leases and Rigs](leases-and-rigs.md)
 - [Marketplace](marketplace.md)
 - [FAQ](faq.md)

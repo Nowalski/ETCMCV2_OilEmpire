@@ -12,15 +12,8 @@
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#00D4AA"/>
       <stop offset="0.5" stop-color="#F5B945"/>
-      <stop offset="1" stop-color="#00D4AA"/>
+      <stop offset="1" stop-color="#FF6B35"/>
     </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
   <rect width="1600" height="980" rx="34" fill="url(#bg)"/>
@@ -28,111 +21,91 @@
   <path d="M44 132H1556" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
 
   <text x="88" y="92" fill="#F6FBF9" font-family="Arial, sans-serif" font-size="48" font-weight="700">Empire Loop</text>
-  <text x="88" y="122" fill="#849690" font-family="Arial, sans-serif" font-size="20">The full player loop from capital deployment to industrial expansion</text>
+  <text x="88" y="122" fill="#849690" font-family="Arial, sans-serif" font-size="20">Land, rigs, production, refining, shipping, settlement, and reinvestment</text>
 
-  <circle cx="1432" cy="84" r="8" fill="#00D4AA" filter="url(#glow)">
-    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="1452" y="90" fill="#A2C8BD" font-family="Arial, sans-serif" font-size="14">live circuit</text>
-
-  <g transform="translate(88 188)">
+  <g transform="translate(88 184)">
     <g>
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 01</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Load OILX</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Bring operating capital</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">into the empire.</text>
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 01</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Get OILX</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Bring operating capital</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">into the field.</text>
     </g>
-    <g transform="translate(364 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 02</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Acquire Lease</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Secure land and open</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">your first field.</text>
+    <g transform="translate(310 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 02</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Acquire Lease</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Secure land for</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">your operation.</text>
     </g>
-    <g transform="translate(728 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 03</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Buy Rig</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Deploy machinery with</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">real production value.</text>
+    <g transform="translate(620 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 03</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Buy Rig</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Add machinery with</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">production value.</text>
     </g>
-    <g transform="translate(1092 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 04</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Assign Fleet</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Turn ownership into</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">active extraction.</text>
+    <g transform="translate(930 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 04</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Assign Fleet</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Turn ownership into</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">active extraction.</text>
     </g>
   </g>
 
-  <g transform="translate(88 448)">
+  <g transform="translate(88 408)">
     <g>
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 05</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Accrue Output</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Let the field work</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">and build pressure.</text>
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 05</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Claim CRUDE</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Collect raw output</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">from your rigs.</text>
     </g>
-    <g transform="translate(364 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 06</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Claim CRUDE</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Collect raw extraction</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">output on demand.</text>
+    <g transform="translate(310 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 06</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Refine REF</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Process raw output</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">into refined product.</text>
     </g>
-    <g transform="translate(728 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 07</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Refine To REF</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Move deeper into the</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">industrial chain.</text>
+    <g transform="translate(620 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 07</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Ship REF</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Choose a timed route</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">and wait for arrival.</text>
     </g>
-    <g transform="translate(1092 0)">
-      <rect width="300" height="170" rx="24" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H274" stroke="url(#edge)" stroke-width="2"/>
-      <text x="30" y="52" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">STEP 08</text>
-      <text x="30" y="92" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="32" font-weight="700">Maintain And Trade</text>
-      <text x="30" y="126" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">Repair, reinvest, sell,</text>
-      <text x="30" y="150" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="18">or push expansion.</text>
+    <g transform="translate(930 0)">
+      <rect width="272" height="154" rx="22" fill="url(#panel)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H248" stroke="url(#edge)" stroke-width="2"/>
+      <text x="28" y="50" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700">STEP 08</text>
+      <text x="28" y="88" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Claim Credit</text>
+      <text x="28" y="120" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">Receive BARRELCREDIT</text>
+      <text x="28" y="142" fill="#A0B1AB" font-family="Arial, sans-serif" font-size="16">from completed exports.</text>
     </g>
   </g>
 
-  <g stroke="url(#edge)" stroke-width="4" stroke-linecap="round">
-    <path d="M388 273H436">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M752 273H800">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1116 273H1164">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1480 370V396H238V448">
-      <animate attributeName="stroke-dashoffset" values="0;-48" dur="2.8s" repeatCount="indefinite"/>
-    </path>
-    <path d="M388 533H436">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
-    </path>
-    <path d="M752 533H800">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1116 533H1164">
-      <animate attributeName="stroke-dasharray" values="0,90;90,0;0,90" dur="2.2s" begin="1s" repeatCount="indefinite"/>
-    </path>
+  <g transform="translate(244 678)">
+    <rect width="1112" height="146" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="42" y="58" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="30" font-weight="700">Then choose your next pressure point</text>
+    <text x="42" y="98" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="19">Redeem BARRELCREDIT, trade assets, repair rigs, expand leases, improve your fleet, or hold for future utility.</text>
   </g>
 
-  <g transform="translate(88 712)">
-    <rect width="1424" height="172" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
-    <text x="36" y="58" fill="#F7FAF9" font-family="Arial, sans-serif" font-size="30" font-weight="700">Player fantasy</text>
-    <text x="36" y="104" fill="#A7B4B0" font-family="Arial, sans-serif" font-size="20">You are not just holding tokens. You are building territory, machinery, output, and market leverage.</text>
-    <text x="36" y="138" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="18" font-weight="700">Own land -> deploy rigs -> extract -> refine -> reinvest</text>
+  <g stroke="url(#edge)" stroke-width="5" stroke-linecap="round">
+    <path d="M360 261H398"/>
+    <path d="M670 261H708"/>
+    <path d="M980 261H1018"/>
+    <path d="M224 338V408"/>
+    <path d="M360 485H398"/>
+    <path d="M670 485H708"/>
+    <path d="M980 485H1018"/>
   </g>
 </svg>

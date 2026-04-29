@@ -1,82 +1,106 @@
-<svg width="1600" height="760" viewBox="0 0 1600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1600" height="860" viewBox="0 0 1600 860" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1600" y2="760" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B0E10"/>
-      <stop offset="0.65" stop-color="#090B0D"/>
-      <stop offset="1" stop-color="#171109"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07110F"/>
+      <stop offset="0.58" stop-color="#090B0D"/>
+      <stop offset="1" stop-color="#171108"/>
     </linearGradient>
-    <linearGradient id="line2" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#00D4AA"/>
-      <stop offset="0.5" stop-color="#FFD67A"/>
-      <stop offset="1" stop-color="#F59E0B"/>
+      <stop offset="0.48" stop-color="#FFD67A"/>
+      <stop offset="1" stop-color="#FF6B35"/>
     </linearGradient>
-    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#14231F"/>
       <stop offset="1" stop-color="#121418"/>
     </linearGradient>
   </defs>
 
-  <rect width="1600" height="760" rx="32" fill="url(#bg2)"/>
-  <rect x="28" y="28" width="1544" height="704" rx="26" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <rect width="1600" height="860" rx="34" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1544" height="804" rx="26" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
 
   <text x="82" y="92" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="46" font-weight="700">Economy Flow</text>
-  <text x="82" y="124" fill="#8EA09A" font-family="Arial, sans-serif" font-size="19">How value moves through the oil empire</text>
+  <text x="82" y="124" fill="#8EA09A" font-family="Arial, sans-serif" font-size="19">From operating capital to production, shipping, settlement, and redemption</text>
 
-  <g transform="translate(82 186)">
+  <g transform="translate(82 178)">
     <g>
-      <rect width="320" height="184" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H294" stroke="url(#line2)" stroke-width="2"/>
-      <text x="28" y="52" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">ENTRY</text>
-      <text x="28" y="96" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">OILX</text>
-      <text x="28" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">The operating currency used</text>
-      <text x="28" y="158" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">to enter and expand the empire.</text>
+      <rect width="292" height="166" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H268" stroke="url(#line)" stroke-width="2"/>
+      <text x="26" y="50" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">OPERATE</text>
+      <text x="26" y="92" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">OILX</text>
+      <text x="26" y="126" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Acquire leases, rigs,</text>
+      <text x="26" y="150" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">maintenance, and fees.</text>
     </g>
 
-    <g transform="translate(372 0)">
-      <rect width="320" height="184" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H294" stroke="url(#line2)" stroke-width="2"/>
-      <text x="28" y="52" fill="#FFD67A" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">OWNERSHIP</text>
-      <text x="28" y="96" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">LEASES + RIGS</text>
-      <text x="28" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">Capital turns into land control</text>
-      <text x="28" y="158" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">and machine power.</text>
+    <g transform="translate(326 0)">
+      <rect width="292" height="166" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H268" stroke="url(#line)" stroke-width="2"/>
+      <text x="26" y="50" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">OWN</text>
+      <text x="26" y="92" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="31" font-weight="700">LEASES + RIGS</text>
+      <text x="26" y="126" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Land and machines turn</text>
+      <text x="26" y="150" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">ownership into output.</text>
     </g>
 
-    <g transform="translate(744 0)">
-      <rect width="320" height="184" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H294" stroke="url(#line2)" stroke-width="2"/>
-      <text x="28" y="52" fill="#F5B945" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">PRODUCTION</text>
-      <text x="28" y="96" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">CRUDE</text>
-      <text x="28" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">Extraction output created by</text>
-      <text x="28" y="158" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">assigned rigs on live leases.</text>
+    <g transform="translate(652 0)">
+      <rect width="292" height="166" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H268" stroke="url(#line)" stroke-width="2"/>
+      <text x="26" y="50" fill="#F5B945" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">PRODUCE</text>
+      <text x="26" y="92" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">CRUDE</text>
+      <text x="26" y="126" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Raw extraction output</text>
+      <text x="26" y="150" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">from assigned rigs.</text>
     </g>
 
-    <g transform="translate(1116 0)">
-      <rect width="320" height="184" rx="24" fill="url(#card2)" stroke="rgba(255,255,255,0.1)"/>
-      <path d="M26 20H294" stroke="url(#line2)" stroke-width="2"/>
-      <text x="28" y="52" fill="#FFB14F" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">INDUSTRY</text>
-      <text x="28" y="96" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">REF</text>
-      <text x="28" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">Refined output that pushes the</text>
-      <text x="28" y="158" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">loop beyond raw extraction.</text>
+    <g transform="translate(978 0)">
+      <rect width="292" height="166" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M24 20H268" stroke="url(#line)" stroke-width="2"/>
+      <text x="26" y="50" fill="#FFB14F" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">REFINE</text>
+      <text x="26" y="92" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="34" font-weight="700">REF</text>
+      <text x="26" y="126" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Refined output ready</text>
+      <text x="26" y="150" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">for trade or export.</text>
     </g>
   </g>
 
-  <g transform="translate(230 434)">
-    <rect width="1140" height="208" rx="28" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
-    <text x="42" y="62" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="30" font-weight="700">Why the loop matters</text>
-    <text x="42" y="106" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="20">The economy is meant to reward empire building, not random clicking.</text>
-    <text x="42" y="152" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="20" font-weight="700">Spend -> Own -> Produce -> Refine -> Reinvest</text>
-    <text x="42" y="186" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="18">Good strategy is about timing, positioning, maintenance, and smart expansion under pressure.</text>
+  <g transform="translate(244 446)">
+    <g>
+      <rect width="330" height="172" rx="24" fill="rgba(255,255,255,0.035)" stroke="rgba(245,185,69,0.22)"/>
+      <path d="M28 22H302" stroke="url(#line)" stroke-width="2"/>
+      <text x="30" y="56" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">SHIP</text>
+      <text x="30" y="98" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="33" font-weight="700">LOGISTICS</text>
+      <text x="30" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Lock REF into a timed</text>
+      <text x="30" y="156" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">route with cost tradeoffs.</text>
+    </g>
+
+    <g transform="translate(392 0)">
+      <rect width="330" height="172" rx="24" fill="rgba(255,255,255,0.035)" stroke="rgba(245,185,69,0.22)"/>
+      <path d="M28 22H302" stroke="url(#line)" stroke-width="2"/>
+      <text x="30" y="56" fill="#FFD67A" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">SETTLE</text>
+      <text x="30" y="98" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="33" font-weight="700">BARRELCREDIT</text>
+      <text x="30" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Claim export credit after</text>
+      <text x="30" y="156" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">the shipment matures.</text>
+    </g>
+
+    <g transform="translate(784 0)">
+      <rect width="330" height="172" rx="24" fill="rgba(255,255,255,0.035)" stroke="rgba(0,212,170,0.22)"/>
+      <path d="M28 22H302" stroke="url(#line)" stroke-width="2"/>
+      <text x="30" y="56" fill="#8FFFE3" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">USE</text>
+      <text x="30" y="98" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="33" font-weight="700">REDEEM</text>
+      <text x="30" y="132" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">Spend credit on offers,</text>
+      <text x="30" y="156" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">utility, or future systems.</text>
+    </g>
   </g>
 
-  <g stroke="url(#line2)" stroke-width="5" stroke-linecap="round">
-    <path d="M402 278H454">
-      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M774 278H826">
-      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" begin="0.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1146 278H1198">
-      <animate attributeName="stroke-dasharray" values="0,120;120,0;0,120" dur="2s" begin="0.4s" repeatCount="indefinite"/>
-    </path>
+  <g transform="translate(82 700)">
+    <rect width="1436" height="82" rx="24" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="32" y="35" fill="#F6FAF8" font-family="Arial, sans-serif" font-size="23" font-weight="700">ETCPOWv2 utility path</text>
+    <text x="32" y="62" fill="#A2B0AC" font-family="Arial, sans-serif" font-size="17">The wider ecosystem token can receive preferred utility paths, such as better shipping fee options where supported.</text>
+  </g>
+
+  <g stroke="url(#line)" stroke-width="5" stroke-linecap="round">
+    <path d="M374 261H408"/>
+    <path d="M700 261H734"/>
+    <path d="M1026 261H1060"/>
+    <path d="M1206 344C1206 405 520 385 410 446"/>
+    <path d="M574 532H636"/>
+    <path d="M966 532H1028"/>
   </g>
 </svg>

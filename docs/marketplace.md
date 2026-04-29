@@ -29,6 +29,7 @@ The marketplace adds:
 - Is it better to buy direct or buy from another player?
 - Is a lease undervalued or overpriced?
 - Should you hold a productive asset or sell into demand?
+- Does your empire need more land, more rigs, or more export capacity next?
 - Are you building a long-term field or flipping positions?
 
 ## Design Direction

@@ -12,7 +12,7 @@ This roadmap is intentionally high-level and public-facing.
 - maintenance
 - marketplace foundations
 
-## Phase 2 - Full App Surface
+## Phase 2 - Player App Surface
 
 - command deck
 - map
@@ -20,10 +20,13 @@ This roadmap is intentionally high-level and public-facing.
 - refinery
 - market
 - leaderboard
-- admin and operator tooling
+- player activity and portfolio views
 
 ## Phase 3 - Live Economy Depth
 
+- REF logistics routes
+- timed shipments
+- BARRELCREDIT claims and redemption
 - stronger market pressure
 - more player interaction
 - more reasons to reinvest
@@ -32,19 +35,22 @@ This roadmap is intentionally high-level and public-facing.
 ## Phase 4 - Mainnet Readiness
 
 - final public docs
-- deployment readiness
+- launch readiness
 - hardening and review
 - public launch coordination
+- public app links and player contract references when ready
 
 ## Phase 5 - Expansion
 
 Potential future directions include:
 
-- logistics
+- richer logistics orders
 - pipelines
+- warehouses
 - storage constraints
 - stronger regional competition
 - deeper prestige and identity systems
+- BARRELCREDIT utility expansion
 - advanced market formats
 
 The roadmap can evolve as the game gets closer to public release.
