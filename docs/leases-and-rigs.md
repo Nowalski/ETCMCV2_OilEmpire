@@ -10,6 +10,8 @@ That land is where your operation lives. Without a lease, a rig has nowhere to w
 
 Leases differ in quality. Higher-quality land supports stronger expansion and more serious production plans.
 
+Prospecting can help players make more informed lease decisions before committing to a new direction.
+
 ## Rigs
 
 A `Rig` is the extraction machine that does the work.
@@ -40,6 +42,7 @@ Different players may choose different paths:
 
 - buy a small footprint and scale slowly
 - chase better land early
+- scout land before expanding
 - stack more rigs over time
 - trade assets when market conditions look better than holding
 

@@ -40,6 +40,26 @@ Logistics is the export layer after refining. A player ships `REF`, waits for th
 
 It can be redeemed for configured offers such as route vouchers, identity/cosmetic items, event entries, or other receipt-backed utility as the game expands.
 
+## What is prospecting?
+
+Prospecting is a scouting layer. It helps players get better information before committing to land or expansion decisions.
+
+## What is prestige?
+
+Prestige is the identity layer for titles, flair, nameplates, and other status/cosmetic choices. It is about expression, not replacing production.
+
+## What are event hedges?
+
+Event hedges are risk decisions around active world events. Players can decide whether an event is worth protecting against, leaning into, or ignoring.
+
+## What are competitions?
+
+Competitions are public goals or cycles where players can push production, activity, or other game objectives against the field.
+
+## What is infrastructure?
+
+Infrastructure is the shared build layer: projects such as pipelines, depots, or regional upgrades that can make the world feel more connected and long-term.
+
 ## Do I need both a lease and a rig?
 
 Yes, the core loop is built around land plus machinery. A rig needs a place to operate.

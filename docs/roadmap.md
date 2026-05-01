@@ -21,12 +21,14 @@ This roadmap is intentionally high-level and public-facing.
 - market
 - leaderboard
 - player activity and portfolio views
+- prospecting, prestige, event, competition, and infrastructure surfaces
 
 ## Phase 3 - Live Economy Depth
 
 - REF logistics routes
 - timed shipments
 - BARRELCREDIT claims and redemption
+- deeper player systems around scouting, identity, events, competitions, and shared builds
 - stronger market pressure
 - more player interaction
 - more reasons to reinvest

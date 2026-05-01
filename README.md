@@ -28,6 +28,7 @@ This repository is the public docs surface. It is intended for players, partners
 - [Game Loop](docs/game-loop.md)
 - [Tokens](docs/tokens.md)
 - [Logistics and BARRELCREDIT](docs/logistics-and-barrelcredit.md)
+- [Player Systems](docs/player-systems.md)
 - [Leases and Rigs](docs/leases-and-rigs.md)
 - [Marketplace](docs/marketplace.md)
 - [FAQ](docs/faq.md)
@@ -40,6 +41,7 @@ This repository is the public docs surface. It is intended for players, partners
 - A player-owned economy with NFTs and game tokens
 - A strategy game focused on land, machinery, output, timing, and market decisions
 - A production chain where raw output can move from `CRUDE` to `REF` to export settlement credit
+- Player systems for scouting, identity, event coverage, competitions, and shared infrastructure
 - A long-term progression game, not a one-click idle screen
 
 ## Economy Snapshot
@@ -75,6 +77,7 @@ This repository is the public docs surface. It is intended for players, partners
 | [Game Loop](docs/game-loop.md) | The full empire progression loop |
 | [Tokens](docs/tokens.md) | What `OILX`, `CRUDE`, `REF`, `BARRELCREDIT`, and `ETCPOWv2` do |
 | [Logistics and BARRELCREDIT](docs/logistics-and-barrelcredit.md) | REF shipping, route timing, BARRELCREDIT claims, and redemption |
+| [Player Systems](docs/player-systems.md) | Prospecting, prestige, event hedge, competitions, and infrastructure |
 | [Leases and Rigs](docs/leases-and-rigs.md) | The two core empire assets |
 | [Marketplace](docs/marketplace.md) | Trading and price discovery |
 | [FAQ](docs/faq.md) | Short answers for common questions |

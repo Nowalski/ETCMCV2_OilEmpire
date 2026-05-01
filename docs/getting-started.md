@@ -45,6 +45,8 @@ Progress comes from decisions, not just clicks.
 - Better rigs improve your fleet
 - Timing claims and refining matters
 - Route speed and shipping cost matter
+- Prospecting can help you scout before committing
+- Events, competitions, and infrastructure can change your priorities
 - Maintenance matters
 - Marketplace timing matters
 - Expansion and reinvestment matter
@@ -54,6 +56,7 @@ Progress comes from decisions, not just clicks.
 - [Game Loop](game-loop.md)
 - [Tokens](tokens.md)
 - [Logistics and BARRELCREDIT](logistics-and-barrelcredit.md)
+- [Player Systems](player-systems.md)
 - [Leases and Rigs](leases-and-rigs.md)
 - [Marketplace](marketplace.md)
 - [FAQ](faq.md)

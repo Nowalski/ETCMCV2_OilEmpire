@@ -27,6 +27,8 @@ The game loop is designed around:
 - resource conversion
 - export timing
 - route selection
+- event risk
+- scouting information
 - reinvestment pressure
 - market decisions
 - empire growth over time
@@ -39,6 +41,9 @@ The game loop is designed around:
 - Should you refine now or hold raw output?
 - Should you ship refined output slowly for lower cost or faster for less waiting?
 - Should you spend BARRELCREDIT on redemption offers or hold it for later utility?
+- Should you prospect before buying into a new area?
+- Should you hedge an active event or keep capital for expansion?
+- Is a competition cycle worth pushing for?
 - When is it worth repairing?
 - When should you sell an asset versus keep compounding?
 
@@ -77,3 +82,15 @@ This makes refined output feel like cargo, not just another balance.
 `BARRELCREDIT` is settlement credit from completed exports.
 
 Players can use it for redemption offers such as route vouchers, cosmetic/identity perks, event entries, or other receipt-backed rewards as the game grows. Redemption is intentionally conservative: it creates utility without promising fixed payouts.
+
+## Wider Player Systems
+
+The empire loop also includes optional layers around production:
+
+- prospecting for better land information
+- prestige for identity and status
+- event hedge choices when world events add pressure
+- competitions for public goals
+- infrastructure projects for longer-term regional development
+
+These systems are meant to create more decisions, not replace the core industrial chain.

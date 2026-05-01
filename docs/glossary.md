@@ -52,6 +52,26 @@ A timed export position created when a player ships `REF`.
 
 Spending `BARRELCREDIT` on a configured player-facing offer or receipt-backed perk.
 
+## Prospecting
+
+Scouting land or parcel quality before committing to an expansion decision.
+
+## Prestige
+
+Identity and status systems such as titles, flair, or cosmetic presentation.
+
+## Event Hedge
+
+A risk-management choice around an active world event.
+
+## Competition
+
+A public player goal or cycle where performance can be compared.
+
+## Infrastructure
+
+Shared regional or industrial projects that can shape longer-term empire strategy.
+
 ## Marketplace
 
 The player-to-player trading surface for empire assets.
